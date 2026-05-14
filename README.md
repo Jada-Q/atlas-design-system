@@ -1,5 +1,7 @@
 # ATLAS Design System
 
+![ATLAS Mobile UI Kit — List · Map · Detail](assets/preview-mobile.png)
+
 **Project ATLAS — Automated Township Lifecycle Advisory System**
 A demographic forecasting dashboard that predicts settlement (集落) extinction in rural Japan using cohort-component projection over census data. Phase 1 covers Akita Prefecture only.
 
