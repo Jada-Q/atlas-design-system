@@ -1,0 +1,107 @@
+/* UI Kit shared styles — replicates the dashboard's Tailwind output. */
+@import url("../../colors_and_type.css");
+
+html, body, #app { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg-app);
+  color: var(--fg-1);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Layout primitives ---------- */
+.page { max-width: 1280px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+
+.row { display: flex; align-items: end; justify-content: space-between; }
+.h1 { font-size: 20px; font-weight: 700; color: var(--fg-1); margin: 0; }
+.subtitle { font-size: 14px; color: var(--fg-4); margin-top: 2px; }
+.subtitle .meta { color: var(--fg-5); margin-left: 8px; }
+
+.grid-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+@media (min-width: 1024px) { .grid-stats { grid-template-columns: repeat(5, 1fr); } }
+
+.grid-two { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 1024px) { .grid-two { grid-template-columns: 1fr 1fr; } }
+
+/* ---------- Cards ---------- */
+.card { background: #fff; border: 1px solid var(--border-1); border-radius: 8px; }
+.card.pad { padding: 16px; }
+.card-title { font-size: 14px; font-weight: 500; color: var(--fg-2); margin: 0 0 12px; }
+
+/* ---------- Stat ---------- */
+.stat .label { font-size: 12px; color: var(--fg-4); }
+.stat .value { font-size: 24px; font-weight: 700; color: var(--fg-1); margin-top: 4px; font-variant-numeric: tabular-nums; }
+.stat .sub { font-size: 12px; color: var(--fg-5); margin-top: 4px; font-variant-numeric: tabular-nums; }
+
+/* ---------- Chips & buttons ---------- */
+.chip { font: inherit; font-size: 12px; padding: 4px 10px; border: 0; border-radius: 4px; cursor: pointer; background: var(--zinc-100); color: var(--fg-3); transition: background 150ms; }
+.chip:hover { background: var(--zinc-200); }
+.chip[aria-pressed="true"] { background: var(--zinc-800); color: #fff; }
+.dismiss { background: var(--zinc-100); color: var(--fg-3); border: 0; border-radius: 4px; padding: 4px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+.dismiss:hover { background: var(--zinc-200); }
+
+.select-native {
+  font: inherit; font-size: 13px; padding: 4px 8px;
+  border: 1px solid var(--border-1); border-radius: 4px; background: #fff;
+  color: var(--fg-2);
+}
+
+/* ---------- Table ---------- */
+.table-shell { overflow: hidden; }
+.table-bar { display: flex; align-items: center; gap: 8px; padding: 12px; border-bottom: 1px solid var(--border-2); flex-wrap: wrap; }
+.table-bar .count { margin-left: auto; font-size: 11px; color: var(--fg-5); font-variant-numeric: tabular-nums; }
+.table-wrap { max-height: 500px; overflow: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+thead { position: sticky; top: 0; background: var(--zinc-50); }
+th { text-align: left; padding: 8px 12px; font-size: 11px; font-weight: 500; color: var(--fg-4); white-space: nowrap; }
+th.num { text-align: right; cursor: pointer; user-select: none; }
+th.num:hover { color: var(--fg-2); }
+td { padding: 8px 12px; color: var(--fg-3); border-top: 1px solid var(--border-3); }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr:hover td { background: var(--zinc-50); }
+td .name { color: var(--fg-1); }
+
+.aging-mid  { color: #f59e0b; }
+.aging-high { color: #ea580c; }
+.aging-crit { color: #dc2626; font-weight: 600; }
+
+.badge { display: inline-block; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.badge.crit  { background: #fee2e2; color: #b91c1c; }
+.badge.warn  { background: #ffedd5; color: #c2410c; }
+.badge.watch { background: #fffbeb; color: #b45309; font-weight: 400; }
+.dash { color: var(--fg-6); }
+
+.row-overflow { border-top: 1px solid var(--border-2); padding: 8px 12px; text-align: center; font-size: 11px; color: var(--fg-5); }
+
+/* ---------- Map ---------- */
+.map-shell { overflow: hidden; }
+#map { height: 500px; width: 100%; }
+.legend-strip {
+  display: flex; align-items: center; gap: 12px;
+  border-top: 1px solid var(--border-2);
+  background: #fff; padding: 8px 12px; font-size: 12px; color: var(--fg-4);
+  flex-wrap: wrap;
+}
+.legend-strip .item { display: inline-flex; align-items: center; gap: 4px; }
+.sw { display: inline-block; width: 12px; height: 12px; border-radius: 2px; }
+
+.leaflet-container { z-index: 1; font: inherit !important; }
+
+/* ---------- Footer ---------- */
+.footer { padding: 8px 0 16px; text-align: center; font-size: 11px; color: var(--fg-5); }
+
+/* ---------- Loading ---------- */
+.loading { display: flex; align-items: center; justify-content: center; height: 500px; background: var(--zinc-50); border-radius: 8px; border: 1px solid var(--border-1); color: var(--fg-5); font-size: 13px; }
+
+/* ---------- Recharts overrides ---------- */
+.recharts-text { fill: var(--fg-4); font-size: 11px; }
+.recharts-cartesian-grid line { stroke: var(--zinc-100); }
+.recharts-tooltip-wrapper { font-size: 12px; }
+.recharts-default-tooltip {
+  background: #fff !important; border: 1px solid var(--border-1) !important;
+  border-radius: 4px !important; padding: 8px 10px !important;
+  box-shadow: 0 1px 3px rgb(0 0 0 / .12), 0 1px 2px rgb(0 0 0 / .08) !important;
+}
+.recharts-tooltip-label, .recharts-tooltip-item { color: var(--fg-2) !important; font-size: 12px !important; }

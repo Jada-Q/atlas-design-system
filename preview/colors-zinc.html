@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 20px 24px; }
+  .scale { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; }
+  .cell { display: flex; flex-direction: column; gap: 4px; }
+  .bar { height: 48px; border-radius: 4px; border: 1px solid rgba(0,0,0,0.04); }
+  .cell b { font-size: 11px; color: var(--fg-1); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .cell .mono { font-family: var(--font-mono); font-size: 9.5px; color: var(--fg-4); }
+</style>
+</head>
+<body>
+<div class="scale">
+  <div class="cell"><div class="bar" style="background:#fafafa"></div><b>50</b><span class="mono">#fafafa</span></div>
+  <div class="cell"><div class="bar" style="background:#f4f4f5"></div><b>100</b><span class="mono">#f4f4f5</span></div>
+  <div class="cell"><div class="bar" style="background:#e4e4e7"></div><b>200</b><span class="mono">#e4e4e7</span></div>
+  <div class="cell"><div class="bar" style="background:#d4d4d8"></div><b>300</b><span class="mono">#d4d4d8</span></div>
+  <div class="cell"><div class="bar" style="background:#a1a1aa"></div><b>400</b><span class="mono">#a1a1aa</span></div>
+  <div class="cell"><div class="bar" style="background:#71717a"></div><b>500</b><span class="mono">#71717a</span></div>
+  <div class="cell"><div class="bar" style="background:#52525b"></div><b>600</b><span class="mono">#52525b</span></div>
+  <div class="cell"><div class="bar" style="background:#3f3f46"></div><b>700</b><span class="mono">#3f3f46</span></div>
+  <div class="cell"><div class="bar" style="background:#27272a"></div><b>800</b><span class="mono">#27272a</span></div>
+  <div class="cell"><div class="bar" style="background:#18181b"></div><b>900</b><span class="mono">#18181b</span></div>
+</div>
+</body>
+</html>

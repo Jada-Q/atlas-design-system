@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; background: var(--bg-app); display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; align-items: center; }
+  .stat-card {
+    background: #fff;
+    border: 1px solid var(--border-1);
+    border-radius: 8px;
+    padding: 16px;
+  }
+  .stat-card .label { font-size: 12px; color: var(--fg-4); }
+  .stat-card .value { font-size: 24px; font-weight: 700; color: var(--fg-1); margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .stat-card .sub { font-size: 12px; color: var(--fg-5); margin-top: 4px; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+  <div class="stat-card"><div class="label">集落数</div><div class="value">2,844</div><div class="sub">分析対象</div></div>
+  <div class="stat-card"><div class="label">2020年人口</div><div class="value">945,613</div><div class="sub">2050年予測: 597,142</div></div>
+  <div class="stat-card"><div class="label">人口変化率</div><div class="value">-36.8%</div><div class="sub">2020→2050</div></div>
+  <div class="stat-card"><div class="label">限界集落</div><div class="value">726</div><div class="sub">全体の25.5%</div></div>
+  <div class="stat-card"><div class="label">2050年消滅予測</div><div class="value">213</div><div class="sub">2100年まで: 1,054</div></div>
+</body>
+</html>

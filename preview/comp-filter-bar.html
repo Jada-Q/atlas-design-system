@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; background: #fff; display: flex; flex-direction: column; gap: 14px; }
+  .row { display: flex; align-items: center; gap: 8px; }
+  .row .legend { font-size: 11px; color: var(--fg-4); width: 90px; }
+  .chip { font-family: var(--font-sans); font-size: 12px; padding: 4px 10px; border-radius: 4px; border: 0; cursor: pointer; }
+  .chip.rest { background: var(--zinc-100); color: var(--fg-3); }
+  .chip.hover { background: var(--zinc-200); color: var(--fg-3); }
+  .chip.active { background: var(--zinc-800); color: #fff; }
+  .chip.disabled { background: var(--zinc-50); color: var(--fg-5); cursor: not-allowed; }
+  select {
+    font-family: var(--font-sans); font-size: 13px; padding: 4px 8px;
+    border: 1px solid var(--border-1); border-radius: 4px; background: #fff;
+    color: var(--fg-2); min-width: 180px;
+  }
+  .group-bar {
+    display: flex; gap: 8px; align-items: center;
+    padding: 12px 14px; border: 1px solid var(--border-1); border-radius: 8px;
+  }
+  .count { margin-left: auto; font-size: 11px; color: var(--fg-5); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div class="row">
+  <span class="legend">chip states</span>
+  <button class="chip rest">全て</button>
+  <button class="chip hover">hover</button>
+  <button class="chip active">限界集落</button>
+  <button class="chip disabled">disabled</button>
+</div>
+<div class="group-bar">
+  <select>
+    <option>全市区町村</option>
+    <option>秋田市</option>
+    <option>横手市</option>
+  </select>
+  <button class="chip rest">全て</button>
+  <button class="chip active">限界集落</button>
+  <button class="chip rest">消滅予測</button>
+  <span class="count">247 / 2,844 件</span>
+</div>
+</body>
+</html>

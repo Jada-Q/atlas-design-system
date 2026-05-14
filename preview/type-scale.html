@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 22px 24px; display: flex; flex-direction: column; gap: 4px; }
+  .row { display: grid; grid-template-columns: 64px 1fr 200px; gap: 16px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid var(--border-2); }
+  .row:last-child { border-bottom: 0; }
+  .row .tag { font-family: var(--font-mono); font-size: 10.5px; color: var(--fg-4); }
+  .row .meta { font-family: var(--font-mono); font-size: 10.5px; color: var(--fg-5); text-align: right; }
+  .row .meta b { color: var(--fg-2); font-weight: 500; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <span class="tag">2xl/bold</span>
+    <span style="font-size:24px;font-weight:700;color:var(--fg-1);font-variant-numeric:tabular-nums">12,847</span>
+    <span class="meta"><b>24px</b> · stat numerals only</span>
+  </div>
+  <div class="row">
+    <span class="tag">xl/bold</span>
+    <span style="font-size:20px;font-weight:700;color:var(--fg-1)">Project ATLAS</span>
+    <span class="meta"><b>20px</b> · page H1</span>
+  </div>
+  <div class="row">
+    <span class="tag">sm/medium</span>
+    <span style="font-size:14px;font-weight:500;color:var(--fg-2)">消滅予測タイムライン</span>
+    <span class="meta"><b>14px</b> · card titles</span>
+  </div>
+  <div class="row">
+    <span class="tag">sm/regular</span>
+    <span style="font-size:14px;color:var(--fg-3)">秋田市 千秋 北の丸</span>
+    <span class="meta"><b>14px</b> · body, table</span>
+  </div>
+  <div class="row">
+    <span class="tag">xs/regular</span>
+    <span style="font-size:12px;color:var(--fg-4)">集落数 · Cohort-Component Method</span>
+    <span class="meta"><b>12px</b> · labels, badges</span>
+  </div>
+</body>
+</html>

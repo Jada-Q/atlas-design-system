@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; background: var(--bg-app); display: flex; flex-direction: column; gap: 16px; }
+  .header {
+    display: flex; align-items: flex-end; justify-content: space-between;
+    padding: 4px 0;
+  }
+  .header h1 { font-size: 20px; font-weight: 700; color: var(--fg-1); margin: 0; }
+  .header .sub { font-size: 14px; color: var(--fg-4); margin-top: 2px; }
+  .header .sub .meta { color: var(--fg-5); margin-left: 8px; }
+  .dismiss {
+    background: var(--zinc-100); color: var(--fg-3);
+    border: 0; border-radius: 4px; padding: 4px 12px;
+    font-size: 13px; cursor: pointer; font-family: var(--font-sans);
+  }
+  .footer {
+    text-align: center; font-size: 11px; color: var(--fg-5);
+    padding-top: 8px; border-top: 1px solid var(--border-2);
+  }
+</style>
+</head>
+<body>
+<div class="header">
+  <div>
+    <h1>Project ATLAS</h1>
+    <div class="sub">秋田県 集落消滅予測ダッシュボード <span class="meta">Cohort-Component Method | 2015-2020 Census</span></div>
+  </div>
+  <button class="dismiss">秋田市 x</button>
+</div>
+<div class="footer">Data: e-Stat National Census 2015, 2020 (Ministry of Internal Affairs and Communications) | Model: Cohort-Component Population Projection</div>
+</body>
+</html>

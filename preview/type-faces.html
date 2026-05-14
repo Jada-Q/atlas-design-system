@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; display: flex; flex-direction: column; gap: 6px; }
+  .face { display: grid; grid-template-columns: 110px 1fr auto; gap: 16px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--border-2); }
+  .face:last-child { border-bottom: 0; }
+  .face .name { font-size: 11px; color: var(--fg-4); font-family: var(--font-mono); }
+  .face .name b { display: block; color: var(--fg-1); font-family: var(--font-sans); font-size: 13px; font-weight: 600; margin-bottom: 2px; }
+  .face .specimen { line-height: 1.15; color: var(--fg-1); }
+  .face .meta { font-size: 10.5px; color: var(--fg-5); font-family: var(--font-mono); text-align: right; }
+</style>
+</head>
+<body>
+  <div class="face">
+    <div class="name"><b>Geist</b>sans · 400 / 500 / 700</div>
+    <div class="specimen" style="font-family:'Geist',sans-serif;font-size:30px;font-weight:700;letter-spacing:-0.01em">Project ATLAS</div>
+    <div class="meta">latin · numerals</div>
+  </div>
+  <div class="face">
+    <div class="name"><b>Noto Sans JP</b>sans · 400 / 500 / 700</div>
+    <div class="specimen" style="font-family:'Noto Sans JP',sans-serif;font-size:24px;font-weight:700">秋田県 集落消滅予測ダッシュボード</div>
+    <div class="meta">日本語 · all UI copy</div>
+  </div>
+  <div class="face">
+    <div class="name"><b>Geist Mono</b>mono · 400 / 500</div>
+    <div class="specimen" style="font-family:'Geist Mono',monospace;font-size:18px">12,847 → 8,213  (-35.9%)</div>
+    <div class="meta">data values · code</div>
+  </div>
+</body>
+</html>

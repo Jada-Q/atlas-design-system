@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 20px 24px; }
+  .scale { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+  .cell { display: flex; flex-direction: column; gap: 6px; }
+  .bar { height: 56px; border-radius: 6px; }
+  .label { display: flex; justify-content: space-between; align-items: baseline; font-size: 11px; color: var(--fg-3); }
+  .label b { font-weight: 600; color: var(--fg-1); }
+  .label .mono { font-family: var(--font-mono); color: var(--fg-4); font-size: 10px; }
+  .axis { display: flex; justify-content: space-between; font-size: 10px; color: var(--fg-5); margin-top: 4px; letter-spacing: 0.04em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="scale">
+  <div class="cell"><div class="bar" style="background:#22c55e"></div><div class="label"><b>safe</b><span>&lt; 30%</span></div><div class="label"><span class="mono">#22c55e</span></div></div>
+  <div class="cell"><div class="bar" style="background:#84cc16"></div><div class="label"><b>low</b><span>30–35%</span></div><div class="label"><span class="mono">#84cc16</span></div></div>
+  <div class="cell"><div class="bar" style="background:#eab308"></div><div class="label"><b>mid</b><span>35–40%</span></div><div class="label"><span class="mono">#eab308</span></div></div>
+  <div class="cell"><div class="bar" style="background:#f59e0b"></div><div class="label"><b>warn</b><span>40–45%</span></div><div class="label"><span class="mono">#f59e0b</span></div></div>
+  <div class="cell"><div class="bar" style="background:#ea580c"></div><div class="label"><b>high</b><span>45–50%</span></div><div class="label"><span class="mono">#ea580c</span></div></div>
+  <div class="cell"><div class="bar" style="background:#dc2626"></div><div class="label"><b>crit</b><span>50%+</span></div><div class="label"><span class="mono">#dc2626</span></div></div>
+</div>
+<div class="axis"><span>healthy</span><span>aging rate (% population 65+)</span><span>extinction risk</span></div>
+</body>
+</html>

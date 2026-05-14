@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; display: flex; flex-direction: column; gap: 6px; }
+  .row { display: grid; grid-template-columns: 60px 1fr 200px; gap: 16px; align-items: center; padding: 4px 0; }
+  .bar { height: 14px; background: var(--zinc-800); border-radius: 2px; }
+  .tag { font-family: var(--font-mono); font-size: 11px; color: var(--fg-4); }
+  .use { font-size: 11px; color: var(--fg-3); text-align: right; }
+</style>
+</head>
+<body>
+  <div class="row"><span class="tag">1 · 4px</span><div class="bar" style="width:4px"></div><span class="use">badge inner padding</span></div>
+  <div class="row"><span class="tag">2 · 8px</span><div class="bar" style="width:8px"></div><span class="use">chip x-padding · header gap</span></div>
+  <div class="row"><span class="tag">3 · 12px</span><div class="bar" style="width:12px"></div><span class="use">table cell x · grid gap</span></div>
+  <div class="row"><span class="tag">4 · 16px</span><div class="bar" style="width:16px"></div><span class="use">card padding · page padding</span></div>
+  <div class="row"><span class="tag">6 · 24px</span><div class="bar" style="width:24px"></div><span class="use">section gap (rare)</span></div>
+  <div class="row"><span class="tag">8 · 32px</span><div class="bar" style="width:32px"></div><span class="use">page top margin</span></div>
+</body>
+</html>

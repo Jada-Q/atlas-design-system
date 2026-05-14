@@ -1,0 +1,34 @@
+/* Preview card base — used by every card in this folder. */
+@import url("../colors_and_type.css");
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: var(--fg-1);
+  font-family: var(--font-sans);
+}
+
+body {
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.row { display: flex; align-items: center; gap: 12px; }
+.col { display: flex; flex-direction: column; gap: 8px; }
+.grid { display: grid; gap: 12px; }
+.divider { height: 1px; background: var(--border-2); margin: 8px 0; }
+
+.swatch {
+  border-radius: var(--radius);
+  border: 1px solid var(--border-1);
+  aspect-ratio: 1 / 1;
+  width: 100%;
+}
+.swatch-row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+.swatch-cap {
+  display: flex; flex-direction: column; gap: 2px;
+  font-size: 11px; color: var(--fg-3);
+}
+.swatch-cap b { color: var(--fg-1); font-weight: 600; font-variant-numeric: tabular-nums; }
+.swatch-cap .mono { color: var(--fg-4); font-size: 10px; }
